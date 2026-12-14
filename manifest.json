@@ -1,11 +1,24 @@
 {
   "manifest_version": 3,
   "name": "Fiche source",
-  "version": "0.1.0",
-  "description": "Affiche le titre et le domaine de la page ouverte.",
-  "permissions": ["activeTab"],
+  "version": "0.2.0",
+  "description": "Affiche dans une petite fenêtre le titre et le domaine du site ouvert, et du site précédent.",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "permissions": ["tabs"],
   "action": {
     "default_title": "Fiche source",
-    "default_popup": "popup.html"
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
   }
 }

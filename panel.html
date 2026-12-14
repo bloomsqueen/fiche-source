@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Fiche source</title>
+  <link rel="stylesheet" href="panel.css">
+    <link rel="icon" href="icon-32.png">
+</head>
+<body>
+  <main class="window">
+    <div class="window-bar">
+      <h1>fiche-source.exe</h1>
+      <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    </div>
+
+    <div class="window-body">
+      <section class="card" aria-labelledby="titre-actuel">
+        <h2 id="titre-actuel" class="card-label">Site actuel</h2>
+        <p class="field-label">Domaine</p>
+        <p class="lcd" id="actuel-domaine">…</p>
+        <p class="field-label">Titre</p>
+        <p class="page-title" id="actuel-titre">…</p>
+      </section>
+
+      <section class="card card-previous" aria-labelledby="titre-precedent">
+        <h2 id="titre-precedent" class="card-label">Site précédent</h2>
+        <p class="field-label">Domaine</p>
+        <p class="lcd" id="precedent-domaine">—</p>
+        <p class="field-label">Titre</p>
+        <p class="page-title" id="precedent-titre">—</p>
+      </section>
+
+      <p id="message" class="message" role="status" hidden></p>
+
+      <p class="deco" aria-hidden="true">˚ʚ♡ɞ˚ &nbsp; ✧ ♪ ★ ♪ ✧ &nbsp; ˚ʚ♡ɞ˚</p>
+    </div>
+  </main>
+  <script src="panel.js"></script>
+</body>
+</html>
